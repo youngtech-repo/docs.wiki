@@ -12,3 +12,4 @@
 ## Operação
 
 * [[Como alterar o fundo de um layout]]
+* [[Como manter o WhatsApp Web com performance para o dia-a-dia]]
