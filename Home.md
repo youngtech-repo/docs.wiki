@@ -4,6 +4,8 @@
 
 * [[Como instalar o WhatsTV]]
 * [[Como atualizar o WhatsTV]]
+* [[Lentidão no WhatsTv - Como resolver rapidamente]]
+
 
 ## Parametrização
 
