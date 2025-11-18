@@ -7,6 +7,6 @@
 1. Cole-os (Ctrl + V) na pasta de instalação do whatstv do cliente.
 1. Quando o sistema perguntar se deseja substituir os arquivos existentes, confirme a substituição para garantir que a atualização seja aplicada corretamente.
 1. Faça o teste do sistema no cliente.
-1. Fim.
+
 
 
