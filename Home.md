@@ -30,3 +30,4 @@
 * [[Sorteio]]
 * [[Relatório]]
 * [[Conteúdo GPT]]
+* [[Quiz]]
