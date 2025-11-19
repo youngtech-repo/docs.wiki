@@ -1,5 +1,5 @@
 1. No título pode colocar o que será sorteado.
-1. Ex: AS 5 primeiras a enviarem #liquidificador, vão ganhar.
+1. Ex: AS 5 primeiras pessoas a enviarem #liquidificador, vão ganhar.
 1. Consegue aplicar a foto do que será sorteado
 1. Aplicar a # do que será sorteado, no exemplo citado #liquidificador
 1. Fazer a captura
