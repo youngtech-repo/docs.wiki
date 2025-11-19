@@ -1,0 +1,1 @@
+Posso gerar um quadro de perguntas para concorrer a alguma premiação por exemplo
