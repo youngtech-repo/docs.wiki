@@ -17,3 +17,16 @@
 * [[Como criar um Layout]]
 * [[Como alterar o fundo de um layout]]
 * [[Como manter o WhatsApp Web com performance para o dia-a-dia]]
+
+
+## Funções e Lâminas
+
+* [[Etiquetas]]
+* [[Enquete]]
+* [[Nuvem de Palavras]]
+* [[Meta]]
+* [[Google Chrome]]
+* [[Pauta]]
+* [[Sorteio]]
+* [[Relatório]]
+* [[Conteúdo GPT]]
