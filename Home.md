@@ -16,7 +16,7 @@
 * [[Como criar uma lâmina rapidamente]]
 * [[Como criar um Layout]]
 * [[Como alterar o fundo de um layout]]
-* [[Como manter o WhatsApp Web com performance para o dia-a-dia]]
+* [[Como atualizar a foto de contato]]
 
 
 ## Funções e Lâminas
