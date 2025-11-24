@@ -1,0 +1,1 @@
+Pré-moderação automatizada: o sistema exclui palavrões e nomes com duplo sentido. Ex: Pinto. Por aqui
