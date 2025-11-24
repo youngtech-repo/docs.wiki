@@ -1,5 +1,6 @@
 
-<img width="46" height="35" alt="image" src="https://github.com/user-attachments/assets/08296de1-cb81-445e-9981-45b3daa45713" />
+<img width="418" height="103" alt="image" src="https://github.com/user-attachments/assets/2b68e0bc-90ac-465d-b0fa-b13c76410e1d" />
+
 
 1. Crie a lâmina de enquete
 1. Coloque a pergunta
