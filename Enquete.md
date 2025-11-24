@@ -1,3 +1,6 @@
+
+<img width="46" height="35" alt="image" src="https://github.com/user-attachments/assets/08296de1-cb81-445e-9981-45b3daa45713" />
+
 1. Crie a lâmina de enquete
 1. Coloque a pergunta
 1. Preencha as palavras chaves, podem ser quantas forem necessárias
@@ -9,4 +12,4 @@
 1. Enquete atualizada e pronta para ir ao ar
 
 
-<img width="46" height="35" alt="image" src="https://github.com/user-attachments/assets/08296de1-cb81-445e-9981-45b3daa45713" />
+
