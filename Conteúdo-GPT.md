@@ -4,7 +4,7 @@
 
 
 
-1. Na geração de conteúdo posso criar o prompt que quiser
+1. Na geração de conteúdo posso criar o prompt que quiser. Exemplo: os aniversariantes do dia, festa na cidade, etc.
 1. Basta clicar no sinal de + em verde, digitar o que gostaria no conteúdo.
 1. Exemplo: posso pedir pra listar os 10 aniversariantes do dia, famosos, e junto um texto com no máximo 60 caracteres.
 1. Clicar para pesquisar
