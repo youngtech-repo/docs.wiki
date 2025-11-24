@@ -13,6 +13,7 @@
 
 ## Operação
 
+* [[Acessar WhatsTv]]
 * [[Como criar uma lâmina rapidamente]]
 * [[Como criar um Layout]]
 * [[Como alterar o fundo de um layout]]
