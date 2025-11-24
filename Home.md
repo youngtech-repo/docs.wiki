@@ -19,7 +19,7 @@
 * [[Como alterar o fundo de um layout]]
 * [[Como atualizar a foto de contato]]
 * [[Moderação]]
-
+* [[Lista de comandos de apresentação]]
 
 ## Funções e Lâminas
 
