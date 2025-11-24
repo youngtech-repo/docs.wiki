@@ -18,6 +18,7 @@
 * [[Como criar um Layout]]
 * [[Como alterar o fundo de um layout]]
 * [[Como atualizar a foto de contato]]
+* [[Moderação]]
 
 
 ## Funções e Lâminas
