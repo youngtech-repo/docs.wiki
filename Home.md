@@ -34,3 +34,4 @@
 * [[Relatório]]
 * [[Conteúdo GPT]]
 * [[Modo Quiz]]
+* [[Vídeo Chamada]]
