@@ -8,9 +8,6 @@
 * [[Instalação e atualização quando se tem um backup]]
 
 
-## Parametrização
-
-* [[Como desativar a captura automática de mensagens]]
 
 ## Operação
 
