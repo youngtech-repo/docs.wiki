@@ -1,8 +1,11 @@
-1. O cliente envia os arquivos
-1. Baixar e copiar
-1. Ir até Disco C:\Whatstv\Layouts criar uma nova pasta para esse cliente, e nessa pasta salvar o arquivo.
-1. Copiar esse diretório criado no Disco C:
-1. No Whatstv, em Layouts, Clique no canto superior direito no sinal de + em verde. Criar e nomear esse layout.
-1. Na mesma tela dos layouts, clicar no "checklist" em verde para configurações. Pode fechar a tela de configurações e ir no canto superior direito "seleção de imagens".
-1. Buscar através da barra de rolagem "imagens>fundo animado e colar o diretório que foi copiado anteriormente.
-1. Está pronto um novo layout. Faça o teste e depois acesse a maquina do cliente para transferir na pasta do whatstv esse novo layout.
+1. Acessar remotamente o cliente
+1. Acessar a pasta com as imagens que o cliente tem
+1. Copiar essa pasta e colar na pasta WhatsTv\layouts
+1. Criar uma cópia a partir de um que já está pronto
+1. Renomear para o novo layout em criação
+1. Na pasta onde está as imagens\fundo animado, copiar o nome do arquivo e colar no diretório que está esse arquivo.
+1. Depois copiar toda a linha do diretório 
+1. Abrir o bloco de notas que foi criado para o novo layout
+1. E colar todo o diretório na linha a partir do sinal =, e salvar.
+1. Feito isso, no Whatstv, abrir esse layout e configurar o alinhamento de texto e imagens se for necessário.
+1. Pronto, feito um novo Layout.
