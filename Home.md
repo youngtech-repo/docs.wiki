@@ -34,3 +34,4 @@
 * [[Vídeo Chamada]]
 * [[Meta Monetizada]]
 * [[Enquete Monetizada]]
+* [[Quiz Monetizado]]
