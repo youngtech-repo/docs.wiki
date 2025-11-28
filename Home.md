@@ -32,3 +32,5 @@
 * [[Conteúdo GPT]]
 * [[Modo Quiz]]
 * [[Vídeo Chamada]]
+* [[Meta Monetizada]]
+* [[Enquete Monetizada]]
