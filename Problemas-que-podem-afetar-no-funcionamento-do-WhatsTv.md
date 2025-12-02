@@ -1,0 +1,1 @@
+1. Antivírus pode ser um dos maiores problemas. Alguns antivírus como por exemplo o CrowdStrike onde a sua abordagem é através da IA, que monitora e impede ameaças em tempo real.
