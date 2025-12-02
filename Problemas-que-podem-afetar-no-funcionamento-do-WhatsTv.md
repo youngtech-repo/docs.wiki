@@ -1,6 +1,6 @@
 1. Antivírus pode ser um dos maiores problemas. Alguns antivírus como por exemplo o CrowdStrike onde a sua abordagem é através da IA, que monitora e impede ameaças em tempo real. Sintomas:
- 1. O WhatsTV não executa
- 1. O whatstv.exe da pasta é excluído
+> 1. O WhatsTV não executa
+> 1. O whatstv.exe da pasta é excluído
 1. o updatedatabase não atualiza a base. Sintoma:
- 1. Não aparecem botões essenciais como play e captura
+> 1. Não aparecem botões essenciais como play e captura
 1. Não aparece a área lateral direita de captura, botões etiquetas e seguras. Isso acontece quando algo no pc impede o download da licença do cliente
