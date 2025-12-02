@@ -6,6 +6,7 @@
 * [[Como atualizar o WhatsTV]]
 * [[Lentidão no WhatsTv - Como resolver rapidamente]]
 * [[Instalação e atualização quando se tem um backup]]
+* [[Problemas que podem afetar no funcionamento do WhatsTv]]
 
 
 
