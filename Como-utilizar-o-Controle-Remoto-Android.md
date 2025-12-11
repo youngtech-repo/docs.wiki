@@ -3,6 +3,7 @@
 
 
 
+1. No tablet deve baixar o app "Youon Controller"
 1. Usar o IP do PC do whatstv
 1. Colocar porta 801
 1. A senha 1234
