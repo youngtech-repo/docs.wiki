@@ -38,3 +38,8 @@
 * [[Meta Monetizada]]
 * [[Enquete Monetizada]]
 * [[Quiz Monetizado]]
+
+
+## Configurações Avançadas
+
+* [[Como executar apresentação MI via remoto em navegador]]
