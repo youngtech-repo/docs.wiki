@@ -29,7 +29,6 @@
 * [[Nuvem de Palavras]]
 * [[Meta]]
 * [[Google Chrome]]
-* [[Pauta]]
 * [[Sorteio]]
 * [[Relatório]]
 * [[Conteúdo GPT]]
