@@ -1,5 +1,9 @@
 # Documentação Youon/WhatsTV
 
+## Conceitos
+
+* [[Fluxograma de dados]]
+
 ## Instalação
 
 * [[Como instalar o WhatsTV]]
