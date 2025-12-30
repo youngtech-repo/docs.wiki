@@ -4,4 +4,4 @@
 1. Entrar na pasta c:\Whatstv
 1. Apagar as pastas "cache" e "User Data"
 1. Fazer o teste com o meu whatsapp, pois o do cliente irá desconectar
-1. Pedir para o cliente reconectar o whatsapp que apresentava o problema e testar para verificar se o problema foi resolvido.
+1. Pedir para o cliente reconectar o whatsapp que apresentava o problema e testar para verificar se foi resolvido.
