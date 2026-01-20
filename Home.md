@@ -12,6 +12,7 @@
 * [[Instalação e atualização quando se tem um backup]]
 * [[Problemas que podem afetar no funcionamento do WhatsTv]]
 * [[Como utilizar o Controle Remoto Android]]
+* [[Problemas de Downloads dentro do WhatsTV]]
 
 
 
