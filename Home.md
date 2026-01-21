@@ -14,6 +14,7 @@
 * [[Como utilizar o Controle Remoto Android]]
 * [[Problemas de Downloads dentro do WhatsTV]]
 * [[Como habilitar o editor de Vídeos do WhatsTV]]
+* [[Como Instalar o Mural Interativo (MI)]]
 
 
 
