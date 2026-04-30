@@ -3,7 +3,8 @@
 <img width="1259" height="490" alt="image" src="https://github.com/user-attachments/assets/0dfffab6-447f-4d29-a101-7185585f1ebc" />
 
 1. Preencha os dados corretamente e clique em "Fazer Download"
-Ao aparecer essa mensagem
+
+1. Ao aparecer essa mensagem
 <img width="1255" height="200" alt="image" src="https://github.com/user-attachments/assets/88032f01-ab5f-408a-aa1c-8af7cbfd5300" />
 
 1. Clique em "Baixar YouOn"
