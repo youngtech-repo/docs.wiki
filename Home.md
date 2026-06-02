@@ -49,3 +49,4 @@
 ## Configurações Avançadas
 
 * [[Como executar apresentação MI via remoto em navegador]]
+* [[Correção de Falhas de Downloads]]
