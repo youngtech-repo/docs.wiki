@@ -12,6 +12,7 @@
 * 349,00 - Analise GPT
 * 349,00 - Corretor GPT
 * 349,00 - Conteúdo GPT
+* 849,00 - Broker API Oficial
 
 ## Cloud
 
