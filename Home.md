@@ -50,3 +50,7 @@
 
 * [[Como executar apresentação MI via remoto em navegador]]
 * [[Correção de Falha no Download de Mídias no WhatsTV.]]
+
+## Comercial
+
+* [[Tabela de Valores]]
