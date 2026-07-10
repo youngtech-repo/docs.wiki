@@ -50,7 +50,6 @@
 
 * [[Como executar apresentação MI via remoto em navegador]]
 * [[Correção de Falha no Download de Mídias no WhatsTV.]]
-* [[Como Transmitir a tela do WhatsTV via NDI usando o ScreenRender.]]
 
 ## Comercial
 
