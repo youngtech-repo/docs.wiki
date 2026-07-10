@@ -66,5 +66,9 @@ Uma das grandes vantagens do Screen Render é a retenção de memória. Uma vez 
 
 * Computadores conectados na mesma rede local via cabo (redes Wi-Fi podem apresentar perda de frames).
 * Software receptor compatível com protocolo NDI (vMix, OBS Studio com plugin NDI, Wirecast, etc.).
-Artigo técnico desenvolvido para a comunidade de operadores de mídia e transmissão do WhatsTV.
+
+***
+
+
+_Artigo técnico desenvolvido para a comunidade de operadores de mídia e transmissão do WhatsTV._
 
