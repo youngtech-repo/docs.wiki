@@ -69,6 +69,5 @@ Uma das grandes vantagens do Screen Render é a retenção de memória. Uma vez 
 
 ***
 
-
 _Artigo técnico desenvolvido para a comunidade de operadores de mídia e transmissão do WhatsTV._
 
