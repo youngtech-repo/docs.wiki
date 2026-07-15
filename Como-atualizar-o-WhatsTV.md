@@ -70,7 +70,7 @@ https://whatstv.com.br/releases
 
 ## ⬇️ Passo 2 — Baixar o Pacote Mais Recente
 
-1. Localize o pacote **mais atual** dentro da pasta `Insiders`, conforme a [nomenclatura explicada acima](#-entendendo-a-nomenclatura-dos-pacotes);
+1. Localize o pacote **mais atual** dentro da pasta `Insiders`, conforme a [nomenclatura explicada acima](https://github.com/youngtech-repo/docs/wiki/Como-atualizar-o-WhatsTV#%EF%B8%8F-entendendo-a-nomenclatura-dos-pacotes);
 2. Clique no arquivo para iniciar o **download** do `.zip`;
 3. Aguarde a conclusão do download.
 
