@@ -127,11 +127,10 @@ Se nenhuma das soluções resolver, **entre em contato com nossa equipe de supor
 ---
 
 ## 🚀 Próximos Passos
-
-- 📖 [Como instalar o WhatsTV](Como-instalar-o-WhatsTV)
-- 🔄 [Como atualizar o WhatsTV](Como-atualizar-o-WhatsTV)
+ 
+- 📥 [Problemas de Downloads dentro do WhatsTV](Problemas-de-Downloads-dentro-do-WhatsTV)
 - 🐢 [Lentidão no WhatsTV — Como resolver rapidamente](Lentid%C3%A3o-no-WhatsTv---Como-resolver-rapidamente)
-- 💾 [Instalação e atualização quando se tem um backup](Instala%C3%A7%C3%A3o-e-atualiza%C3%A7%C3%A3o-quando-se-tem-um-backup)
+- 🔄 [Como atualizar o WhatsTV](Como-atualizar-o-WhatsTV)
 - 💬 [Falar com o suporte](#) <!-- adicionar link/canal de suporte -->
 
 ---
