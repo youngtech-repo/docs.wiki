@@ -128,10 +128,10 @@ Se o problema persistir, **entre em contato com nossa equipe de suporte**.
 ---
 
 ## 🚀 Próximos Passos
-
+ 
 - 📖 [Como instalar o WhatsTV](Como-instalar-o-WhatsTV)
 - 🔄 [Como atualizar o WhatsTV](Como-atualizar-o-WhatsTV)
-- 📥 [Problemas de Downloads dentro do WhatsTV](Problemas-de-Downloads-dentro-do-WhatsTV)
+- 🖼️ [Como Instalar o Mural Interativo (MI)](Como-Instalar-o-Mural-Interativo-%28MI%29)
 - 💬 [Falar com o suporte](#) <!-- adicionar link/canal de suporte -->
 
 ---
