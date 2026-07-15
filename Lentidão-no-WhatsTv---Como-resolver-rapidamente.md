@@ -115,8 +115,9 @@ Se o problema persistir após seguir todos os passos, **entre em contato com nos
 ---
 
 ## 🚀 Próximos Passos
-
-- 📖 [Como instalar o WhatsTV](Como-instalar-o-WhatsTV)
+ 
+- ⚠️ [Problemas que podem afetar no funcionamento do WhatsTV](Problemas-que-podem-afetar-no-funcionamento-do-WhatsTV)
+- 📥 [Problemas de Downloads dentro do WhatsTV](Problemas-de-Downloads-dentro-do-WhatsTV)
 - 🔄 [Como atualizar o WhatsTV](Como-atualizar-o-WhatsTV)
 - 💬 [Falar com o suporte](#) <!-- adicionar link/canal de suporte -->
 
