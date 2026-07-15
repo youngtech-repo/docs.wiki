@@ -126,8 +126,8 @@ Se o problema persistir, **entre em contato com nossa equipe de suporte**.
 
 ## 🚀 Próximos Passos
 
-- 📖 [Como configurar a vitrine do WhatsTV](#) <!-- adicionar link da página da wiki -->
-- 🎨 [Personalizando os slides (JSON/CSS)](#) <!-- adicionar link da página da wiki -->
+- 🔄 [Como atualizar o WhatsTV](Como-atualizar-o-WhatsTV)
+- 🐢 [Lentidão no WhatsTV — Como resolver rapidamente](Lentid%C3%A3o-no-WhatsTv---Como-resolver-rapidamente)
 - 💬 [Falar com o suporte](#) <!-- adicionar link/canal de suporte -->
 
 ---
