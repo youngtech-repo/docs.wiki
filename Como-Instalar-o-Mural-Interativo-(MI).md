@@ -144,7 +144,7 @@ Se o problema persistir após seguir todos os passos, **entre em contato com nos
 ---
 
 ## 🚀 Próximos Passos
-
+ 
 - 🔄 [Como atualizar o WhatsTV](Como-atualizar-o-WhatsTV)
 - 🎬 [Como habilitar o editor de Vídeos do WhatsTV](Como-habilitar-o-editor-de-V%C3%ADdeos-do-WhatsTV)
 - ⚠️ [Problemas que podem afetar no funcionamento do WhatsTV](Problemas-que-podem-afetar-no-funcionamento-do-WhatsTV)
