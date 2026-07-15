@@ -125,11 +125,12 @@ Se o problema persistir, **entre em contato com nossa equipe de suporte**.
 ---
 
 ## 🚀 Próximos Passos
-
+ 
 - 🔄 [Como atualizar o WhatsTV](Como-atualizar-o-WhatsTV)
-- 🐢 [Lentidão no WhatsTV — Como resolver rapidamente](Lentid%C3%A3o-no-WhatsTv---Como-resolver-rapidamente)
+- 📱 [Como utilizar o Controle Remoto Android](Como-utilizar-o-Controle-Remoto-Android)
+- 💾 [Instalação e atualização quando se tem um backup](Instala%C3%A7%C3%A3o-e-atualiza%C3%A7%C3%A3o-quando-se-tem-um-backup)
+- ⚠️ [Problemas que podem afetar no funcionamento do WhatsTV](Problemas-que-podem-afetar-no-funcionamento-do-WhatsTV)
 - 💬 [Falar com o suporte](#) <!-- adicionar link/canal de suporte -->
-
 ---
 
 *Documentação mantida pela equipe **YouOn / WhatsTV**. Última atualização: Julho de 2026.*
