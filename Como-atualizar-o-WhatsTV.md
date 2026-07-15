@@ -129,9 +129,11 @@ Se o problema persistir, **entre em contato com nossa equipe de suporte**.
 ---
 
 ## 🚀 Próximos Passos
-
+ 
 - 📖 [Como instalar o WhatsTV](Como-instalar-o-WhatsTV)
-- 🐢 [Lentidão no WhatsTV — Como resolver rapidamente](Lentid%C3%A3o-no-WhatsTv---Como-resolver-rapidamente)
+- 💾 [Instalação e atualização quando se tem um backup](Instala%C3%A7%C3%A3o-e-atualiza%C3%A7%C3%A3o-quando-se-tem-um-backup)
+- 🖼️ [Como Instalar o Mural Interativo (MI)](Como-Instalar-o-Mural-Interativo-%28MI%29)
+- ⚠️ [Problemas que podem afetar no funcionamento do WhatsTV](Problemas-que-podem-afetar-no-funcionamento-do-WhatsTV)
 - 💬 [Falar com o suporte](#) <!-- adicionar link/canal de suporte -->
 
 ---
