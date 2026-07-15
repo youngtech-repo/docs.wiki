@@ -31,7 +31,7 @@ A atualização do **WhatsTV** é feita de forma **manual**, substituindo os arq
 
 ## ✅ Requisitos
 
-- WhatsTV **já instalado** na máquina *(veja: [Como instalar o WhatsTV](Como-instalar-o-WhatsTV))*;
+- WhatsTV **já instalado** na máquina *(veja: [Como instalar o WhatsTV](https://github.com/youngtech-repo/docs/wiki/Como-instalar-o-WhatsTV))*;
 - Acesso à internet para download do pacote;
 - Permissão para **modificar arquivos** na pasta de instalação;
 - WhatsTV **fechado** durante a substituição dos arquivos.
