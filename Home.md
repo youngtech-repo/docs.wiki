@@ -49,7 +49,7 @@
 ## Configurações Avançadas
 
 * [[Como executar apresentação MI via remoto em navegador]]
-* [Como Esconder o Cursor do Mouse na Apresentação do WhatsTV](https://github.com/youngtech-repo/docs/wiki/Como-Esconder-o-Cursor-do-Mouse-na-Apresenta%C3%A7%C3%A3o-do-WhatsTV)
+* [[Como Esconder o Cursor do Mouse na Apresentação do WhatsTV]]
 * [[Correção de Falha no Download de Mídias no WhatsTV.]]
 * [[Como Transmitir a tela do WhatsTV via NDI usando o ScreenRender]]
 
