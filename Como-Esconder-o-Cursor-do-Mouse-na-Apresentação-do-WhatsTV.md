@@ -56,7 +56,7 @@ cursor
 2. Será exibida a opção:
 
 ```
-Sistema Esconder Cursor
+Sistema > Esconder Cursor
 ```
 
 ---
