@@ -52,7 +52,7 @@
 * [[Como Esconder o Cursor do Mouse na Apresentação do WhatsTV]]
 * [[Correção de Falha no Download de Mídias no WhatsTV.]]
 * [[Como Transmitir a tela do WhatsTV via NDI usando o ScreenRender]]
-* [Como Criar uma Segunda Instância do WhatsTV](https://github.com/youngtech-repo/docs/wiki/Como-Criar-uma-Segunda-Inst%C3%A2ncia-do-WhatsTV)
+* [[Como Criar uma Segunda Instância do WhatsTV]]
 
 ## Comercial
 
