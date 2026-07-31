@@ -53,6 +53,7 @@
 * [[Correção de Falha no Download de Mídias no WhatsTV.]]
 * [[Como Transmitir a tela do WhatsTV via NDI usando o ScreenRender]]
 * [[Como Criar uma Segunda Instância do WhatsTV]]
+* [[Como Alterar o Fundo da Enquete]]
 
 ## Comercial
 
