@@ -66,7 +66,7 @@ Se o telespectador **ligou** para o WhatsApp da emissora, a ligação aparece no
 
 ## 3. A janela da videochamada e a triagem
 
-A janela da videochamada fica no canto da tela de Participações. Você pode **arrastá-la** pela barra de cima e **minimizá-la**. Fechar a conversa **não** derruba a chamada, mas **sair da tela de Participações ou fechar a aba, sim**: a janela fecha e não volta. Mantenha Participações aberta até encerrar.
+A janela da videochamada fica no canto da tela de Participações. Você pode **arrastá-la** pela barra de cima e **minimizá-la**. Fechar a conversa **não** derruba a chamada. Se você sair da tela de Participações, recarregar a página ou fechar a aba, a chamada continua valendo: ao voltar para Participações, **a janela reabre sozinha** e religa a sua câmera e o seu microfone. Se a chamada estiver no ar, o seu microfone volta mudo.
 
 ![Estados da janela da videochamada](https://raw.githubusercontent.com/wiki/youngtech-repo/docs/images/videochamada/03-janela.png)
 
@@ -160,5 +160,6 @@ A lâmina **Videochamada** cobre a tela que estava passando. Quando a chamada sa
 | O telespectador não autorizou o uso de imagem | Sem a autorização, ele não entra. Explique e, se ele concordar, peça para tocar em **Voltar** e autorizar. |
 | Eco ou microfonia no ar | Quase sempre é a **TV da casa do telespectador com som**. Tire da Vitrine e oriente de novo (item 4). |
 | Aviso "Já existe uma videochamada em andamento" | Só uma videochamada por vez. Encerre a atual antes de iniciar outra. |
-| Saí da tela de Participações durante a chamada | A janela da videochamada fecha e **não dá para reabri-la**. Envie um novo link. Se a chamada estava **no ar**, ela continua na Vitrine: acione o suporte. Por isso, não saia de Participações nem feche a aba enquanto a chamada estiver ativa. |
+| Saí da tela de Participações ou recarreguei a página durante a chamada | Volte para Participações: a janela da videochamada **reabre sozinha** com a chamada em andamento, inclusive se ela estiver no ar. Se o navegador pedir, libere de novo a câmera e o microfone. |
+| A janela reabriu, mas sem a minha câmera | Confira se a câmera e o microfone estão liberados no navegador. Mesmo sem eles, os botões **Tirar da Vitrine** e **Encerrar** continuam funcionando. |
 | O telespectador virou o celular | A moldura na TV se ajusta ao formato do vídeo (em pé ou deitado), **desde que a rotação automática da tela esteja ativada no celular**. Se estiver travada, a imagem continua no formato anterior. |
