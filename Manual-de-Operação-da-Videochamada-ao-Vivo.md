@@ -1,7 +1,5 @@
 Com a **Videochamada ao Vivo**, um telespectador que está conversando com a emissora pelo WhatsApp entra **ao vivo na TV** usando só o celular, sem instalar nenhum aplicativo. O operador envia um link pelo Chat e conversa com o telespectador para preparar a entrada. Depois, com um clique, coloca o telespectador na Vitrine para falar com o apresentador.
 
-> Este manual trata da videochamada do **Chat** (tela Participações), que leva o telespectador para a **Vitrine**. Para o modo de convidado especial do WhatsTV, veja [[Vídeo Chamada]].
-
 ---
 
 ## Antes de começar
