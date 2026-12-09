@@ -28,6 +28,7 @@
 * [[Como atualizar a foto de contato]]
 * [[Moderação]]
 * [[Lista de comandos de apresentação]]
+* [[Manual de Operação da Videochamada ao Vivo]]
 
 ## Funções e Lâminas
 
