@@ -1,6 +1,6 @@
-Com a **Videochamada ao Vivo**, um telespectador que está conversando com a emissora pelo WhatsApp entra **ao vivo na TV** usando só o celular, sem instalar nenhum aplicativo. O operador envia um link pelo ContentChat e conversa com o telespectador para preparar a entrada. Depois, com um clique, coloca o telespectador na Vitrine para falar com o apresentador.
+Com a **Videochamada ao Vivo**, um telespectador que está conversando com a emissora pelo WhatsApp entra **ao vivo na TV** usando só o celular, sem instalar nenhum aplicativo. O operador envia um link pelo Chat e conversa com o telespectador para preparar a entrada. Depois, com um clique, coloca o telespectador na Vitrine para falar com o apresentador.
 
-> Este manual trata da videochamada do **ContentChat** (Participações), que leva o telespectador para a **Vitrine**. Para o modo de convidado especial do WhatsTV, veja [[Vídeo Chamada]].
+> Este manual trata da videochamada do **Chat** (tela Participações), que leva o telespectador para a **Vitrine**. Para o modo de convidado especial do WhatsTV, veja [[Vídeo Chamada]].
 
 ---
 
@@ -10,7 +10,7 @@ Com a **Videochamada ao Vivo**, um telespectador que está conversando com a emi
 |---|---|
 | **Plano** | Plano **Prime** com o recurso **Videochamada** liberado. Se o botão não aparecer, fale com o suporte. |
 | **WhatsApp** | A conexão de WhatsApp da emissora pareada. O link vai por ela. |
-| **PC do operador** | ContentChat aberto na tela **Participações**, com **câmera** e **microfone** liberados no navegador. O ideal é usar **fone de ouvido**. |
+| **PC do operador** | Chat aberto na tela **Participações**, com **câmera** e **microfone** liberados no navegador. O ideal é usar **fone de ouvido**. |
 | **PC da Vitrine** (ligado à TV) | Mural aberto no Google Chrome, com o **microfone do estúdio** conectado e liberado no Chrome. A saída de som desse PC deve chegar à mesa de áudio, porque é por ela que a voz do telespectador vai ao ar. |
 | **Visual na TV** (opcional) | A tela que vai ao ar é a lâmina **Videochamada** do **Editor de Layouts**. Nela você ajusta o fundo, o quadro do vídeo (raio, borda, sombra, espelhar) e a tarja com o nome do telespectador. Ela não entra no ciclo de telas: só aparece quando o operador coloca a chamada no ar. |
 
@@ -18,11 +18,11 @@ Com a **Videochamada ao Vivo**, um telespectador que está conversando com a emi
 
 ## O fluxo em resumo
 
-1. O operador **envia o link** pelo ContentChat.
+1. O operador **envia o link** pelo Chat.
 2. O telespectador abre o link no celular, **autoriza o uso de imagem** e **entra na chamada**.
 3. **Triagem:** o operador conversa com o telespectador, confere imagem e som e o **orienta a tirar o som da TV de casa**.
-4. O operador clica em **Colocar na Vitrine**. O áudio **passa do operador para o estúdio** e o telespectador aparece na TV.
-5. Terminada a participação, o operador clica em **Tirar da Vitrine** e **encerra** a chamada.
+4. O operador clica em **Colocar na Vitrine**. O telespectador aparece na TV e o **operador da emissora faz a transição de áudio** para o estúdio.
+5. Terminada a participação, o operador clica em **Tirar da Vitrine**, **faz a transição de áudio de volta** e **encerra** a chamada.
 
 ---
 
@@ -80,7 +80,7 @@ A janela da videochamada fica no canto da tela de Participações. Você pode **
 
 **Na triagem, confira:**
 
-- se a imagem e o som estão bons e o telespectador está bem enquadrado. O celular pode ficar em pé ou deitado, e a TV se ajusta sozinha;
+- se a imagem e o som estão bons e o telespectador está bem enquadrado. O celular pode ficar em pé ou deitado, e a TV se ajusta ao formato, desde que a **rotação automática da tela** esteja ativada no celular;
 - se o local está iluminado e sem barulho;
 - qual é o assunto e o nome correto do telespectador;
 - **se a TV de casa está sem som** (próximo item).
@@ -104,27 +104,31 @@ Durante a participação, ele deve acompanhar **pelo celular**, que não tem atr
 
 ---
 
-## 5. Colocar na Vitrine: a troca de áudio operador ↔ estúdio
+## 5. Colocar na Vitrine: a transição de áudio operador ↔ estúdio
 
-Quando a triagem terminar, clique em **Colocar na Vitrine**. O sistema faz a **troca de áudio automaticamente**:
+Quando a triagem terminar, clique em **Colocar na Vitrine**. A imagem do telespectador vai para a TV na hora, mas **a transição de áudio entre o operador e o estúdio fica por conta do operador da emissora**. O sistema não faz essa troca sozinho, nem na entrada nem na saída do ar.
 
-![Troca de áudio entre operador e estúdio](https://raw.githubusercontent.com/wiki/youngtech-repo/docs/images/videochamada/07-audio.png)
+![Transição de áudio entre operador e estúdio](https://raw.githubusercontent.com/wiki/youngtech-repo/docs/images/videochamada/07-transicao-audio.png)
 
 | | Triagem | No ar (na Vitrine) |
 |---|---|---|
-| **Microfone do operador** | Ligado: conversa com o telespectador. | **Silenciado automaticamente.** |
-| **Quem fala com o telespectador** | O operador. | O **apresentador**, pelo microfone do estúdio conectado ao PC da Vitrine. |
+| **Quem conversa com o telespectador** | O operador, pelo microfone do PC dele. | O **apresentador**, pelo microfone do estúdio conectado ao PC da Vitrine. |
 | **Voz do telespectador** | Só o operador ouve. | Sai no **som do PC da Vitrine**, que vai para a mesa de áudio e para o ar. |
 | **TV** | Segue a programação normal. | Mostra o telespectador por cima da tela que estava passando. |
 
-O sistema avisa: **"No ar! Seu microfone foi silenciado — agora quem fala é o estúdio."**
+### Ao colocar no ar
 
-**Cuidados na troca:**
+1. Combine com o operador de áudio do estúdio: o canal do **PC da Vitrine** precisa estar aberto na mesa.
+2. Clique em **Colocar na Vitrine**.
+3. Pare de falar com o telespectador e confira se o **seu microfone está mudo** (ícone do microfone riscado na janela). A partir daqui, quem conversa é o apresentador. Se o seu microfone ficar ligado, o telespectador ouve você e o estúdio ao mesmo tempo.
 
-- **Não religue o seu microfone enquanto estiver no ar.** Se fizer isso, o telespectador passa a ouvir você e o estúdio ao mesmo tempo.
-- Combine com o operador de áudio do estúdio: o canal do **PC da Vitrine** precisa estar aberto na mesa antes de clicar em **Colocar na Vitrine**.
-- O telespectador continua vendo a sua câmera no canto do celular, e isso é normal. Se preferir, desligue a câmera.
-- Ao clicar em **Tirar da Vitrine**, o áudio **volta sozinho** para você e o seu microfone é religado, para você se despedir ou combinar uma nova entrada.
+O telespectador continua vendo a sua câmera no canto do celular, e isso é normal. Se preferir, desligue a câmera.
+
+### Ao tirar do ar
+
+1. Clique em **Tirar da Vitrine**.
+2. **O áudio não volta sozinho.** O operador da emissora faz a transição de volta: fecha o canal do PC da Vitrine na mesa e confere se o **microfone do operador** está ligado na janela da videochamada.
+3. Só então retome a conversa com o telespectador para se despedir ou combinar uma nova entrada.
 
 ### Como fica na TV
 
@@ -159,5 +163,4 @@ A lâmina **Videochamada** cobre a tela que estava passando. Quando a chamada sa
 | Eco ou microfonia no ar | Quase sempre é a **TV da casa do telespectador com som**. Tire da Vitrine e oriente de novo (item 4). |
 | Aviso "Já existe uma videochamada em andamento" | Só uma videochamada por vez. Encerre a atual antes de iniciar outra. |
 | Saí da tela de Participações durante a chamada | A janela da videochamada fecha e **não dá para reabri-la**. Envie um novo link. Se a chamada estava **no ar**, ela continua na Vitrine: acione o suporte. Por isso, não saia de Participações nem feche a aba enquanto a chamada estiver ativa. |
-| O telespectador virou o celular | A moldura na TV se ajusta sozinha ao formato do vídeo. |
-| A chamada fica gravada? | Não. A videochamada não é gravada. |
+| O telespectador virou o celular | A moldura na TV se ajusta ao formato do vídeo (em pé ou deitado), **desde que a rotação automática da tela esteja ativada no celular**. Se estiver travada, a imagem continua no formato anterior. |
