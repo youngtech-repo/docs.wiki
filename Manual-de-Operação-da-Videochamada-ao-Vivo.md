@@ -1,3 +1,6 @@
+# Manual de Operação da Videochamada ao Vivo
+
+
 Com a **Videochamada ao Vivo**, um telespectador que está conversando com a emissora pelo WhatsApp entra **ao vivo na TV** usando só o celular, sem instalar nenhum aplicativo. O operador envia um link pelo Chat e conversa com o telespectador para preparar a entrada. Depois, com um clique, coloca o telespectador na Vitrine para falar com o apresentador.
 
 ---
