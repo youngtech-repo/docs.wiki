@@ -4,6 +4,10 @@
 
 * [[Fluxograma de dados]]
 
+## Vídeos
+
+* [[Vídeos de Apresentação dos Recursos]]
+
 ## Instalação
 
 * [[Como instalar o WhatsTV]]
